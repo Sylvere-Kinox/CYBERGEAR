@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/Logo.png" type="Le logo du site">
+    <title>FAQ - Questions sur les Casques Audio | CYBERGEAR</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { cyber: { bg: '#050A18', accent: '#00F0FF', secondary: '#7000FF' } },
+                    fontFamily: { urbanist: ['Urbanist', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background: #050A18; color: #e5e7eb; font-family: 'Urbanist'; }
+        .glass-faq { 
+            background: rgba(255, 255, 255, 0.03); 
+            border: 1px solid rgba(255, 255, 255, 0.1); 
+            backdrop-filter: blur(8px);
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease-in-out;
+        }
+        .glass-header {
+            background: rgba(5, 10, 24, 0.9);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+        }
+        .glass-cookie { 
+            background: rgba(5, 10, 24, 0.9);
+            border: 1px solid rgba(255, 255, 255, 0.1); 
+            backdrop-filter: blur(15px);
+        }
+    </style>
+</head>
+<body>
+    <header class="sticky top-0 z-50 glass-header border-b border-gray-800 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex items-center">
+                    <a href="index.html" class="text-3xl font-black tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-cyber-accent to-cyber-secondary hover:text-white transition">
+                        CYBER<span class="text-white">GEAR</span>
+                    </a>
+                </div>
+
+                <nav class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-6 lg:space-x-8">
+                        <a href="top10.html" class="text-gray-300 hover:text-cyber-accent px-3 py-2 rounded-md text-sm font-bold uppercase tracking-wider transition">Top 10 Casques</a>
+                        <a href="comparator.html" class="text-gray-300 hover:text-cyber-accent px-3 py-2 rounded-md text-sm font-bold uppercase tracking-wider transition">Comparateur</a>
+                        <a href="blog.html" class="text-gray-300 hover:text-cyber-accent px-3 py-2 rounded-md text-sm font-bold uppercase tracking-wider transition">Tests & Guides</a>
+                        <a href="faq.html" class="text-gray-300 hover:text-cyber-accent px-3 py-2 rounded-md text-sm font-bold uppercase tracking-wider transition">FAQ</a>
+                        <a href="index.html" class="bg-cyber-accent text-cyber-bg hover:bg-white px-5 py-2 rounded-full text-sm font-bold uppercase transition shadow-[0_0_15px_rgba(0,240,255,0.4)]">
+                            Nouveautés 
+                        </a>
+                    </div>
+                </nav>
+
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button" class="bg-gray-900 inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-gray-800 focus:ring-white">
+                        <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="max-w-3xl mx-auto px-6 py-12">
+        
+        <h1 class="text-4xl font-black mb-4 text-center text-transparent bg-clip-text bg-gradient-to-r from-cyber-secondary to-cyber-accent">
+            ASSISTANCE <span class="text-white">DÉDIÉE AUX CASQUES</span>
+        </h1>
+        <p class="text-center text-lg text-gray-400 mb-12">
+            Réponses aux questions courantes sur notre fonctionnement, nos tests de casques et le processus d'achat.
+        </p>
+
+        <div id="faq-general" class="space-y-4">
+            
+            <div class="glass-faq rounded-lg overflow-hidden">
+                <button class="w-full text-left p-4 font-semibold text-white hover:bg-black/20 transition flex justify-between items-center" onclick="toggleFaq('faq1')">
+                    <span>Quel est votre rôle exact dans le processus d'achat de mon casque ?</span>
+                    <span id="icon-faq1" class="text-cyber-accent transform rotate-0 transition-transform">+</span>
+                </button>
+                <div id="faq1" class="faq-answer p-4 pt-0 text-gray-400">
+                    <p>Nous sommes un site indépendant de sélection et de tests de casques audio et gaming. Nous ne vendons rien directement. Nous vous redirigeons vers des plateformes marchandes (principalement <a href="https://www.amazon.fr?tag=smarttrack0e-21" class="text-cyber-accent hover:underline">Amazon</a>) pour finaliser l'achat. Nous percevons une commission si vous achetez après avoir cliqué sur nos liens (affiliation).</p>
+                </div>
+            </div>
+            
+            <div class="glass-faq rounded-lg overflow-hidden">
+                <button class="w-full text-left p-4 font-semibold text-white hover:bg-black/20 transition flex justify-between items-center" onclick="toggleFaq('faq2')">
+                    <span>Comment choisissez-vous les casques que vous testez ?</span>
+                    <span id="icon-faq2" class="text-cyber-accent transform rotate-0 transition-transform">+</span>
+                </button>
+                <div id="faq2" class="faq-answer p-4 pt-0 text-gray-400">
+                    <p>Notre sélection est basée sur l'innovation, le rapport qualité/prix, et les avis utilisateurs vérifiés des casques. Nous achetons la majorité des modèles pour garantir des tests impartiaux. Nous n'acceptons que très rarement des produits offerts, et nous le signalons toujours.</p>
+                </div>
+            </div>
+
+            <div class="glass-faq rounded-lg overflow-hidden">
+                <button class="w-full text-left p-4 font-semibold text-white hover:bg-black/20 transition flex justify-between items-center" onclick="toggleFaq('faq3')">
+                    <span>Les prix affichés sont-ils toujours exacts ?</span>
+                    <span id="icon-faq3" class="text-cyber-accent transform rotate-0 transition-transform">+</span>
+                </button>
+                <div id="faq3" class="faq-answer p-4 pt-0 text-gray-400">
+                    <p>Les prix affichés sont mis à jour via l'API Amazon mais peuvent varier légèrement et rapidement. <strong>Le prix sur Amazon au moment de la transaction fait foi.</strong> Nous vous recommandons de vérifier le prix final sur le site du marchand avant de valider votre commande.</p>
+                </div>
+            </div>
+
+            <div class="glass-faq rounded-lg overflow-hidden">
+                <button class="w-full text-left p-4 font-semibold text-white hover:bg-black/20 transition flex justify-between items-center" onclick="toggleFaq('faq4')">
+                    <span>Combien de temps durent vos tests de casques ?</span>
+                    <span id="icon-faq4" class="text-cyber-accent transform rotate-0 transition-transform">+</span>
+                </button>
+                <div id="faq4" class="faq-answer p-4 pt-0 text-gray-400">
+                    <p>Chaque casque est testé pendant au moins 2 semaines dans des conditions réelles d'utilisation : écoute musicale, gaming, appels vidéo, transports. Nous évaluons le confort sur de longues sessions, la qualité audio dans différents genres musicaux, et la durabilité des matériaux.</p>
+                </div>
+            </div>
+
+            <div class="glass-faq rounded-lg overflow-hidden">
+                <button class="w-full text-left p-4 font-semibold text-white hover:bg-black/20 transition flex justify-between items-center" onclick="toggleFaq('faq5')">
+                    <span>Puis-je vous envoyer mon casque à tester ?</span>
+                    <span id="icon-faq5" class="text-cyber-accent transform rotate-0 transition-transform">+</span>
+                </button>
+                <div id="faq5" class="faq-answer p-4 pt-0 text-gray-400">
+                    <p>Nous apprécions votre intérêt, mais nous ne testons que les modèles que nous sélectionnons nous-mêmes pour garantir l'impartialité. Si vous êtes un fabricant, vous pouvez nous contacter pour discuter d'une éventuelle collaboration, mais nous gardons toujours notre indépendance éditoriale.</p>
+                </div>
+            </div>
+
+            <div class="glass-faq rounded-lg overflow-hidden">
+                <button class="w-full text-left p-4 font-semibold text-white hover:bg-black/20 transition flex justify-between items-center" onclick="toggleFaq('faq6')">
+                    <span>Comment fonctionnent les liens d'affiliation ?</span>
+                    <span id="icon-faq6" class="text-cyber-accent transform rotate-0 transition-transform">+</span>
+                </button>
+                <div id="faq6" class="faq-answer p-4 pt-0 text-gray-400">
+                    <p>Lorsque vous cliquez sur un lien produit et effectuez un achat dans les 24 heures, nous recevons une petite commission (généralement 3-5%) sans surcoût pour vous. C'est ce qui nous permet de maintenir le site gratuit et de continuer nos tests. Le prix reste identique que vous passiez par notre lien ou non.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="bg-gray-900/50 border-t border-gray-800 mt-20 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                
+                <div>
+                    <h3 class="text-lg font-bold text-cyber-accent mb-4 uppercase">Exploration</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white transition">Accueil</a></li>
+                        <li><a href="top10.html" class="text-gray-400 hover:text-white transition">Nos Classements</a></li>
+                        <li><a href="blog.html" class="text-gray-400 hover:text-white transition">Le Labo de Tests</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold text-cyber-accent mb-4 uppercase">Légal</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="legal.html" class="text-gray-400 hover:text-white transition">Mentions Légales & CGU</a></li>
+                        <li><a href="legal.html" class="text-gray-400 hover:text-white transition">Politique de Confidentialité</a></li>
+                        <li><a href="faq.html" class="text-gray-400 hover:text-white transition">FAQ Générale</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-span-2 md:col-span-1">
+                    <h3 class="text-lg font-bold text-cyber-accent mb-4 uppercase">A Propos</h3>
+                    <p class="text-sm text-gray-500">
+                        Nous sommes une plateforme indépendante dédiée à la sélection des meilleurs casques audio et gaming. Notre mission : vous faire gagner du temps et de l'argent.
+                    </p>
+                </div>
+                
+                <div class="col-span-2 md:col-span-1">
+                    <h3 class="text-lg font-bold text-red-400 mb-4 uppercase">Affiliation</h3>
+                    <p class="text-xs text-gray-400">
+                        "En tant que Partenaire Amazon, CYBERGEAR réalise un bénéfice sur les achats remplissant les conditions requises."
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="mt-10 pt-6 border-t border-gray-800 text-center">
+                <p class="text-sm text-gray-500">
+                    &copy; 2024 CYBERGEAR. Tous droits réservés. Design Cyber-Tech Dark.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="cookie-banner" class="fixed bottom-0 left-0 right-0 z-[9999] p-4 hidden">
+        <div class="max-w-7xl mx-auto glass-cookie rounded-lg shadow-2xl p-5 flex flex-col md:flex-row items-center justify-between space-y-4 md:space-y-0 md:space-x-6">
+            
+            <div class="text-sm text-gray-300 flex-grow">
+                <p>
+                    🍪 Nous utilisons des cookies pour analyser notre trafic, optimiser votre expérience et afficher les liens d'affiliation. En cliquant sur "Accepter", vous consentez à l'utilisation de ces technologies.
+                    <a href="legal.html" class="text-cyber-accent hover:underline font-bold ml-1">En savoir plus (Politique de Confidentialité)</a>
+                </p>
+            </div>
+            
+            <div class="flex flex-shrink-0 space-x-3">
+                <button onclick="personalizeCookies()" class="px-4 py-2 text-sm font-bold rounded border border-gray-600 text-gray-300 hover:border-white transition">
+                    Personnaliser
+                </button>
+                <button onclick="acceptCookies()" class="bg-cyber-accent text-cyber-bg px-4 py-2 text-sm font-bold rounded hover:bg-white transition shadow-[0_0_10px_rgba(0,240,255,0.4)]">
+                    Accepter
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Script pour l'accordéon FAQ
+        function toggleFaq(id) {
+            const content = document.getElementById(id);
+            const icon = document.getElementById('icon-' + id);
+            
+            if (content.style.maxHeight) {
+                content.style.maxHeight = null;
+                icon.style.transform = 'rotate(0deg)';
+            } else {
+                content.style.maxHeight = content.scrollHeight + 20 + "px";
+                icon.style.transform = 'rotate(45deg)';
+            }
+        }
+
+        // Gestion des cookies
+        const COOKIE_NAME = 'cybergear_rgpd_consent';
+        const EXPIRATION_DAYS = 395;
+
+        function checkCookieConsent() {
+            if (!getCookie(COOKIE_NAME)) {
+                document.getElementById('cookie-banner').classList.remove('hidden');
+            }
+        }
+
+        function acceptCookies() {
+            setCookie(COOKIE_NAME, 'accepted', EXPIRATION_DAYS);
+            document.getElementById('cookie-banner').classList.add('hidden');
+            alert("Merci d'avoir accepté les cookies. Vous pouvez naviguer !");
+        }
+
+        function personalizeCookies() {
+            alert("Redirection vers les paramètres de cookies");
+        }
+
+        function setCookie(name, value, days) {
+            let expires = "";
+            if (days) {
+                const date = new Date();
+                date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+                expires = "; expires=" + date.toUTCString();
+            }
+            document.cookie = name + "=" + (value || "")  + expires + "; path=/; SameSite=Lax";
+        }
+
+        function getCookie(name) {
+            const nameEQ = name + "=";
+            const ca = document.cookie.split(';');
+            for(let i=0; i < ca.length; i++) {
+                let c = ca[i];
+                while (c.charAt(0) === ' ') c = c.substring(1, c.length);
+                if (c.indexOf(nameEQ) === 0) return c.substring(nameEQ.length, c.length);
+            }
+            return null;
+        }
+
+        window.onload = checkCookieConsent;
+    </script>
+</body>
+</html>
