@@ -93,10 +93,25 @@
                     </div>
                 </nav>
                 <div class="-mr-2 flex md:hidden">
+                    <button type="button" onclick="toggleMobileMenu()" class="bg-gray-900 inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-gray-800 focus:ring-white">
+                        <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                        </svg>
+                    </button>
                 </div>
             </div>
         </div>
     </header>
+
+    <div class="md:hidden hidden" id="mobile-menu">
+        <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-gray-900/90 border-t border-gray-800">
+            <a href="top10.html" class="text-gray-300 hover:text-cyber-accent block px-3 py-2 rounded-md text-base font-medium">Top 10</a>
+            <a href="comparator.html" class="text-gray-300 hover:text-cyber-accent block px-3 py-2 rounded-md text-base font-medium">Comparateur</a>
+            <a href="blog.html" class="text-gray-300 hover:text-cyber-accent block px-3 py-2 rounded-md text-base font-medium">Tests & Guides</a>
+            <a href="faq.html" class="text-gray-300 hover:text-cyber-accent block px-3 py-2 rounded-md text-base font-medium">FAQ</a>
+            <a href="#" class="bg-cyber-accent text-cyber-bg block px-3 py-2 rounded-md text-base font-medium">Nouveautés</a>
+        </div>
+    </div>
     
     <main class="max-w-7xl mx-auto px-4 py-12 sm:px-6 lg:px-8">
         
@@ -390,6 +405,11 @@
                 if (c.indexOf(nameEQ) === 0) return c.substring(nameEQ.length, c.length);
             }
             return null;
+        }
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
         }
 
         window.onload = checkCookieConsent;
